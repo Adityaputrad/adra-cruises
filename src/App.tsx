@@ -549,7 +549,7 @@ export default function App() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.2 }}
-            className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base"
+            className="mx-auto mt-5 max-w-3xl text-balance leading-relaxed text-slate-300 sm:text-base"
           >
             Pelayaran ekspedisi mewah berbasis di Jakarta &amp; Labuan Bajo.
             Jelajahi keheningan Raja Ampat, Komodo, hingga Kepulauan Banda
