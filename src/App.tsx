@@ -378,7 +378,7 @@ export default function App() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.2 }}
-                      className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate-100/90 sm:text-base"
+className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate-100/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] sm:text-base"
           >
             Pelayaran ekspedisi mewah berbasis di Jakarta &amp; Labuan Bajo.
             Jelajahi keheningan Raja Ampat, Komodo, hingga Kepulauan Banda
@@ -416,7 +416,7 @@ export default function App() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.4 }}
-          className="relative z-20 mx-auto w-full max-w-4xl rounded-3xl border border-white/15 bg-slate-950/65 p-3 shadow-2xl backdrop-blur-xl sm:p-4"
+          className="relative z-20 mx-auto w-full max-w-3xl rounded-3xl border border-white/15 bg-slate-950/50 p-3 shadow-2xl backdrop-blur-xl sm:p-4"
         >
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-4">
             <label className="flex flex-col rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5">
@@ -490,7 +490,7 @@ export default function App() {
 
             <button
               onClick={() => openReservation(`${regionFilter} Odyssey`)}
-              className="flex items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200"
+              className="flex items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200"
             >
               Find Voyage <ArrowRight className="h-4 w-4" />
             </button>
