@@ -248,7 +248,7 @@ function CinematicOceanScene({
 
       {/* Cruise Ship Silhouette SVG */}
       <motion.div
-        className="absolute bottom-[27%] left-1/2 z-10 w-[860px] max-w-[115vw] -translate-x-1/2"
+        className="absolute bottom-[16%] left-1/2 z-10 w-[860px] max-w-[115vw] -translate-x-1/2"
         style={{
           x: mousePos.x * 16,
           y: mousePos.y * 6,
