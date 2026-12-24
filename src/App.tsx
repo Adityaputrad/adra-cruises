@@ -421,12 +421,11 @@ export default function App() {
       <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 md:px-8">
         <nav className="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-white/10 bg-slate-950/55 px-5 py-3 backdrop-blur-xl">
           <a href="#hero" className="flex items-center gap-2.5">
-            <span
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5"
-              style={{ color: mood.accent }}
-            >
-              <Compass className="h-5 w-5" />
-            </span>
+                     <img
+           src="/logo.png"
+           alt="Adra Cruises"
+           className="h-10 w-10 rounded-full object-contain"
+         />
             <div>
               <span className="block text-sm font-semibold tracking-[0.22em] text-white">
                 ADRA
