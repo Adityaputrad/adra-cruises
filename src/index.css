@@ -5,8 +5,8 @@ html, body, #root {
   min-height: 100%;
   background-color: #030712;
 }
-body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+body, button, input, select {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
 }
 
 h1, h2, h3, h4, .font-serif {
