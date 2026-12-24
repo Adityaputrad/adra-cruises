@@ -253,7 +253,7 @@ export default function App() {
                      <img
            src="/logo.png"
            alt="Adra Cruises"
-           className="h-14 w-14 object-contain"
+           className="h-12 w-12 object-contain"
          />
                  <div className="leading-none">
        <span className="font-serif block text-2xl font-semibold tracking-wider text-[#DFC793]">
