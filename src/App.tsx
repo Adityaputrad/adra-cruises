@@ -416,7 +416,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.4 }}
-          className="relative z-20 mx-auto w-full max-w-3xl rounded-3xl border border-white/15 bg-slate-950/50 p-3 shadow-2xl backdrop-blur-xl sm:p-4"
+          className="relative z-20 mx-auto mt-8 w-full max-w-3xl rounded-3xl border border-white/15 bg-slate-950/50 p-3 shadow-2xl backdrop-blur-xl sm:p-4"
         >
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-4">
             <label className="flex flex-col rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5">
