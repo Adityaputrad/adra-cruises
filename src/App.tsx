@@ -253,7 +253,7 @@ export default function App() {
                      <img
            src="/logo.png"
            alt="Adra Cruises"
-           className="h-11 w-11 rounded-full object-contain"
+           className="h-14 w-14 object-contain"
          />
                  <div className="leading-none">
        <span className="font-serif block text-2xl font-semibold tracking-wider text-[#DFC793]">
@@ -265,7 +265,7 @@ export default function App() {
      </div>
           </a>
 
-          <div className="hidden items-center gap-7 text-xs font-medium tracking-wider text-slate-300 md:flex">
+          <div className="hidden items-center gap-9 text-sm font-normal tracking-normal text-slate-100/90 md:flex">
             <a href="#voyages" className="transition hover:text-white">
               Voyages
             </a>
@@ -283,7 +283,7 @@ export default function App() {
           <div className="hidden md:block">
             <button
               onClick={() => openReservation(VOYAGES[0].title)}
-              className="rounded-full bg-white px-5 py-2 text-xs font-semibold tracking-wide text-slate-950 transition hover:bg-slate-200"
+              className="rounded-full bg-white px-6 py-2.5 text-sm font-semibold tracking-wide text-slate-950 shadow-md transition hover:bg-[#DFC793] hover:text-slate-950"
             >
               Reserve Suite
             </button>
