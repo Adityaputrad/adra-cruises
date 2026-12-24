@@ -190,13 +190,6 @@ const JOURNAL_ENTRIES = [
   },
 ];
 
-const STARS = Array.from({ length: 42 }, (_, i) => ({
-  id: i,
-  top: `${(i * 19) % 52}%`,
-  left: `${(i * 31) % 100}%`,
-  size: (i % 3) + 1,
-  delay: (i % 5) * 0.6,
-}));
 
 function CinematicOceanScene({
   mood,
