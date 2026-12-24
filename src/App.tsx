@@ -253,16 +253,16 @@ export default function App() {
                      <img
            src="/logo.png"
            alt="Adra Cruises"
-           className="h-10 w-10 rounded-full object-contain"
+           className="h-11 w-11 rounded-full object-contain"
          />
-            <div>
-              <span className="block text-sm font-semibold tracking-[0.22em] text-white">
-                ADRA
-              </span>
-              <span className="block text-[9px] uppercase tracking-[0.25em] text-slate-400">
-                Indonesia Voyages
-              </span>
-            </div>
+                 <div className="leading-none">
+       <span className="font-serif block text-2xl font-semibold tracking-wider text-[#DFC793]">
+         ADRA
+       </span>
+       <span className="mt-1 block text-[9px] uppercase tracking-[0.22em] text-slate-200/80">
+         Indonesia Voyages
+       </span>
+     </div>
           </a>
 
           <div className="hidden items-center gap-7 text-xs font-medium tracking-wider text-slate-300 md:flex">
@@ -366,19 +366,19 @@ export default function App() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.1 }}
-            className="text-4xl font-light tracking-tight text-white sm:text-6xl md:text-7xl"
-          >
-            Sail Beyond the{" "}
-            <span className="font-serif italic text-slate-200">
-              Nusantara Horizon
-            </span>
+                      className="font-serif text-5xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl md:text-7xl"
+        >
+          Sail Beyond the
+          <span className="block text-[#DFC793]">
+            Nusantara Horizon
+          </span>
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.2 }}
-            className="mx-auto mt-5 max-w-3xl text-balance leading-relaxed text-slate-300 sm:text-base"
+                      className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate-100/90 sm:text-base"
           >
             Pelayaran ekspedisi mewah berbasis di Jakarta &amp; Labuan Bajo.
             Jelajahi keheningan Raja Ampat, Komodo, hingga Kepulauan Banda
