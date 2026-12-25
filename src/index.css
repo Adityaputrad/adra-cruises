@@ -13,9 +13,25 @@ h1, h2, h3, h4, .font-serif {
   font-family: 'Playfair Display', Georgia, serif;
 }
 .luxury-ocean-bg {
-  background-color: #030712;
-  background-image: 
-    radial-gradient(circle at 15% 20%, rgba(223, 199, 147, 0.09) 0%, transparent 40%),
-    radial-gradient(circle at 85% 60%, rgba(30, 64, 175, 0.14) 0%, transparent 45%),
-    radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.8) 0%, transparent 50%);
+  background-color: #060b14;
+  background-image:
+    /* Bintik bintang halus */
+    radial-gradient(1.5px 1.5px at 12% 20%, rgba(223, 199, 147, 0.45), transparent),
+    radial-gradient(1px 1px at 28% 65%, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 45% 18%, rgba(223, 199, 147, 0.35), transparent),
+    radial-gradient(1px 1px at 68% 35%, rgba(255, 255, 255, 0.3), transparent),
+    radial-gradient(1.5px 1.5px at 84% 72%, rgba(223, 199, 147, 0.4), transparent),
+    radial-gradient(1px 1px at 92% 22%, rgba(255, 255, 255, 0.35), transparent),
+    /* Motif garis ombak / kontur emas tipis */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='600' viewBox='0 0 1200 600'%3E%3Cg fill='none' stroke='%23DFC793' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M-100 120 C 200 40, 400 220, 700 110 C 950 20, 1100 180, 1300 90'/%3E%3Cpath d='M-100 180 C 220 90, 420 280, 720 170 C 970 80, 1120 240, 1300 150'/%3E%3Cpath d='M-100 420 C 180 340, 440 520, 740 400 C 980 300, 1120 470, 1300 390'/%3E%3Cpath d='M-100 480 C 200 400, 460 580, 760 460 C 1000 360, 1140 530, 1300 450'/%3E%3C/g%3E%3C/svg%3E"),
+    /* Pendaran cahaya emas kiri & biru laut kanan */
+    radial-gradient(circle at 12% 22%, rgba(223, 199, 147, 0.12), transparent 42%),
+    radial-gradient(circle at 88% 78%, rgba(30, 64, 175, 0.16), transparent 48%),
+    linear-gradient(180deg, #060b14 0%, #091221 50%, #060b14 100%);
+  background-size:
+    auto, auto, auto, auto, auto, auto,
+    cover,
+    cover, cover, cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
