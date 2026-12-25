@@ -124,6 +124,7 @@ const VESSELS = [
       "Spa Laut & Sauna Panoramik",
       "Peralatan Selam & Kayak Privat",
     ],
+    image: "/adra-nusantara.jpeg",
   },
   {
     name: "Adra Banda",
@@ -137,6 +138,7 @@ const VESSELS = [
       "Tender Speedboat Berkecepatan Tinggi",
       "Lounge Perpustakaan Maritim",
     ],
+    image: "/adra-banda.jpeg",
   },
 ];
 
@@ -581,11 +583,11 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       {/* VESSELS SECTION */}
       <section
         id="vessels"
-        className="border-y border-white/10 bg-slate-950/60 py-24"
+        className="luxury-ocean-bg border-y border-white/10 py-24"
       >
         <div className="mx-auto max-w-6xl px-4 md:px-8">
           <div className="mb-12">
-            <span className="text-xs uppercase tracking-[0.25em] text-sky-400">
+            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
               Our Fleet
             </span>
             <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
@@ -599,6 +601,14 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
                 key={vessel.name}
                 className="rounded-3xl border border-white/10 bg-gradient-to-br from-slate-900/90 to-slate-950 p-8"
               >
+                <div className="relative mb-6 h-56 w-full overflow-hidden rounded-2xl">
+  <img
+    src={vessel.image}
+    alt={vessel.name}
+    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+  />
+  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+</div>
                 <div className="flex items-start justify-between">
                   <div>
                     <span className="text-xs uppercase tracking-widest text-slate-400">
@@ -608,7 +618,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
                       {vessel.name}
                     </h3>
                   </div>
-                  <Ship className="h-7 w-7 text-sky-400/80" />
+                  <Ship className="h-7 w-7 text-[#DFC793]/80" />
                 </div>
 
                 <div className="my-6 grid grid-cols-3 gap-3 border-y border-white/10 py-4 text-center">
