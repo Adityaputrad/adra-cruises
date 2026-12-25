@@ -83,6 +83,7 @@ const VOYAGES = [
     mood: "twilight" as MoodKey,
     description:
       "Berlayar menembus gugusan pulau karst Wayag dan laguna tersembunyi Misool dengan kapal ekspedisi butik berkapasitas terbatas.",
+    image: "/raja-ampat.jpg",
   },
   {
     id: "komodo",
@@ -94,6 +95,7 @@ const VOYAGES = [
     mood: "golden" as MoodKey,
     description:
       "Nikmati matahari terbenam dari puncak Pulau Padar, perairan jernih Pink Beach, dan pengalaman bersantap privat di atas dek terbuka.",
+    image: "/komodo.jpg",
   },
   {
     id: "banda",
@@ -105,6 +107,7 @@ const VOYAGES = [
     mood: "midnight" as MoodKey,
     description:
       "Telusuri jalur rempah bersejarah menuju Benteng Belgica, dinding karang vulkanik, dan perairan dalam Laut Banda di bawah bintang.",
+    image: "/banda.jpg",
   },
 ];
 
@@ -527,9 +530,17 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
               className="flex flex-col justify-between rounded-3xl border border-white/10 bg-slate-900/45 p-7 backdrop-blur-sm transition hover:border-white/25"
             >
               <div>
+                <div className="relative mb-5 h-48 w-full overflow-hidden rounded-2xl">
+                  <img
+                    src={voyage.image}
+                    alt={voyage.title}
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
+                </div>
                 <div className="mb-4 flex items-center justify-between text-xs text-slate-400">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-3 py-1">
-                    <Clock className="h-3 w-3 text-sky-400" />
+                    <Clock className="h-3 w-3 text-[#DFC793]" />
                     {voyage.duration}
                   </span>
                   <span>{voyage.season}</span>
