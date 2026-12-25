@@ -83,7 +83,7 @@ const VOYAGES = [
     mood: "twilight" as MoodKey,
     description:
       "Berlayar menembus gugusan pulau karst Wayag dan laguna tersembunyi Misool dengan kapal ekspedisi butik berkapasitas terbatas.",
-    image: "/raja-ampat.jpg",
+    image: "/raja-ampat.jpeg",
   },
   {
     id: "komodo",
@@ -95,7 +95,7 @@ const VOYAGES = [
     mood: "golden" as MoodKey,
     description:
       "Nikmati matahari terbenam dari puncak Pulau Padar, perairan jernih Pink Beach, dan pengalaman bersantap privat di atas dek terbuka.",
-    image: "/komodo.jpg",
+    image: "/komodo.jpeg",
   },
   {
     id: "banda",
@@ -107,7 +107,7 @@ const VOYAGES = [
     mood: "midnight" as MoodKey,
     description:
       "Telusuri jalur rempah bersejarah menuju Benteng Belgica, dinding karang vulkanik, dan perairan dalam Laut Banda di bawah bintang.",
-    image: "/banda.jpg",
+    image: "/banda.jpeg",
   },
 ];
 
