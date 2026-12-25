@@ -501,12 +501,13 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       {/* VOYAGES SECTION */}
       <section
         id="voyages"
-        className="mx-auto max-w-6xl px-4 py-24 md:px-8"
+        className="luxury-ocean-bg relative w-full px-4 py-24 md:px-8"
       >
+        <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <span className="text-xs uppercase tracking-[0.25em] text-sky-400">
-              Signature Voyages
+            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
+              Signature Voyages ✦
             </span>
             <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
               Rute Pilihan Nusantara
@@ -563,7 +564,8 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
             </motion.div>
           ))}
         </div>
-      </section>
+      </div>
+    </section>
 
       {/* VESSELS SECTION */}
       <section
