@@ -647,7 +647,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
                 <ul className="space-y-2.5 text-sm text-slate-300">
                   {vessel.highlights.map((item) => (
                     <li key={item} className="flex items-center gap-2.5">
-                      <Anchor className="h-3.5 w-3.5 text-sky-400" />
+                      <Anchor className="h-3.5 w-3.5 text-[#DFC793]" />
                       {item}
                     </li>
                   ))}
@@ -659,13 +659,14 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       </section>
 
       {/* DESTINATIONS SECTION */}
-      <section
+            <section
         id="destinations"
-        className="mx-auto max-w-6xl px-4 py-24 md:px-8"
+        className="luxury-ocean-bg py-24"
       >
+        <div className="mx-auto max-w-6xl px-4 md:px-8">
         <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <span className="text-xs uppercase tracking-[0.25em] text-sky-400">
+            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
               Destinations
             </span>
             <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
@@ -687,12 +688,12 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
                   .getElementById("hero")
                   ?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="group rounded-3xl border border-white/10 bg-slate-900/40 p-6 text-left transition hover:border-sky-400/50 hover:bg-slate-900/80"
+              className="group rounded-3xl border border-white/10 bg-[#060d18]/75 p-6 text-left backdrop-blur-sm transition hover:border-[#DFC793]/50 hover:bg-[#060d18]/90"
             >
-              <span className="text-[10px] uppercase tracking-widest text-sky-400">
+              <span className="text-[10px] uppercase tracking-widest text-[#DFC793]">
                 {dest.region}
               </span>
-              <h3 className="mt-2 text-lg font-medium text-white group-hover:text-sky-200">
+             <h3 className="mt-2 text-lg font-medium text-white group-hover:text-[#DFC793]">
                 {dest.name}
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-slate-400">
@@ -701,7 +702,8 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
             </button>
           ))}
         </div>
-      </section>
+      </div>
+    </section>
 
       {/* JOURNAL SECTION */}
       <section
