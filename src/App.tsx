@@ -588,7 +588,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
         <div className="mx-auto max-w-6xl px-4 md:px-8">
           <div className="mb-12">
             <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
-              Our Fleet
+              Our Fleet ✦
             </span>
             <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
               Armada Kapal Butik Adra
