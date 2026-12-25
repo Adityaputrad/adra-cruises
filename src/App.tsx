@@ -518,7 +518,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
               Rute Pilihan Nusantara
             </h2>
           </div>
-          <p className="max-w-md text-sm text-slate-400">
+          <p className="max-w-md text-sm leading-relaxed text-slate-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">
             Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk
             menjangkau perairan paling jernih jauh dari keramaian.
           </p>
