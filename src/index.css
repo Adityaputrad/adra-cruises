@@ -32,7 +32,7 @@ h1, h2, h3, h4, .font-serif {
       rgba(6, 13, 24, 0.50) 75%,
       #050b14 100%
     ),
-    url("/bg-continuous-journey.jpg");
+    url("/bg-continuous-journey.jpeg");
   background-size: cover;
   background-position: center 22%;
   background-repeat: no-repeat;
