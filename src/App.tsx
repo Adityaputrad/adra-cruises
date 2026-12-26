@@ -512,25 +512,38 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       >
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#070E1A]/90 via-transparent to-[#070E1A]/95" />
         <div className="relative z-10 mx-auto max-w-6xl">
-                    <div className="mb-12 flex flex-col items-start gap-5">
-        <div>
-          <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
-            Signature Voyages ✦
-          </span>
-          <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
-            Rute Pilihan Nusantara
-          </h2>
+                <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col items-start gap-5">
+          <div>
+            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
+              Signature Voyages ✦
+            </span>
+            <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
+              Rute Pilihan Nusantara
+            </h2>
+          </div>
+
+          <div className="relative max-w-lg pl-5">
+            <span className="pointer-events-none absolute bottom-0 left-0 top-0 w-[1.5px] bg-[#DFC793]/75">
+              <span className="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#DFC793]" />
+            </span>
+
+            <p className="text-sm leading-relaxed text-slate-200/95">
+              Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk menjangkau perairan paling jernih jauh dari keramaian.
+            </p>
+          </div>
         </div>
 
-        <div className="relative max-w-lg pl-5">
-          {/* Garis emas vertikal dengan titik di tengah */}
-          <span className="pointer-events-none absolute bottom-0 left-0 top-0 w-[1.5px] bg-[#DFC793]/75">
-            <span className="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#DFC793]" />
+        <div className="flex flex-col items-start gap-1.5 text-left md:items-end md:text-right">
+          <span className="text-[11px] uppercase tracking-[0.22em] text-[#DFC793]/90">
+            Pelayaran Privat • Nahkoda Lokal
           </span>
-
-          <p className="text-sm leading-relaxed text-slate-200/95">
-            Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk menjangkau perairan paling jernih jauh dari keramaian.
-          </p>
+          <span className="font-mono text-xs tracking-widest text-slate-200/90 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+            0°30&apos;S 130°30&apos;E — INDONESIA TIMUR
+          </span>
+          <span className="text-[11px] italic tracking-wide text-slate-400">
+            Raja Ampat • Komodo • Kepulauan Banda
+          </span>
         </div>
       </div>
 
