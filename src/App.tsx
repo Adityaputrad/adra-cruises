@@ -504,9 +504,10 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       </section>
 
       {/* VOYAGES SECTION */}
+      <div className="bg-continuous-journey min-h-screen">
       <section
         id="voyages"
-        className="luxury-ocean-bg relative w-full px-4 py-24 md:px-8"
+        className="relative w-full px-4 py-24 md:px-8"
       >
         <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
@@ -583,7 +584,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       {/* VESSELS SECTION */}
       <section
         id="vessels"
-        className="luxury-ocean-bg border-y border-white/10 py-24"
+        className="border-y border-white/10 py-24"
       >
         <div className="mx-auto max-w-6xl px-4 md:px-8">
           <div className="mb-12">
@@ -661,7 +662,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       {/* DESTINATIONS SECTION */}
             <section
         id="destinations"
-        className="luxury-ocean-bg py-24"
+        className="py-24"
       >
         <div className="mx-auto max-w-6xl px-4 md:px-8">
         <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
@@ -708,11 +709,11 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       {/* JOURNAL SECTION */}
       <section
         id="journal"
-        className="border-t border-white/10 bg-slate-950/40 py-24"
+        className="border-t border-white/10 py-24"
       >
         <div className="mx-auto max-w-6xl px-4 md:px-8">
           <div className="mb-12">
-            <span className="text-xs uppercase tracking-[0.25em] text-sky-400">
+            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
               Logbook &amp; Journal
             </span>
             <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
@@ -728,7 +729,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
               >
                 <div>
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
-                    <span className="text-sky-400">{entry.category}</span>
+                    <span className="text-#DFC793">{entry.category}</span>
                     <span>{entry.date}</span>
                   </div>
                   <h3 className="mt-4 text-lg font-medium leading-snug text-white">
@@ -741,13 +742,14 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
           </div>
         </div>
       </section>
+        </div>
 
       {/* FOOTER */}
       <footer className="border-t border-white/10 bg-[#02050c] py-16">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-3 md:px-8">
           <div>
             <div className="flex items-center gap-2.5">
-              <Compass className="h-5 w-5 text-sky-400" />
+              <Compass className="h-5 w-5 text-#DFC793" />
               <span className="text-base font-semibold tracking-[0.22em] text-white">
                 ADRA
               </span>
