@@ -512,7 +512,7 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       >
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#070E1A]/90 via-transparent to-[#070E1A]/95" />
         <div className="relative z-10 mx-auto max-w-6xl">
-              <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+                    <div className="mb-12 flex flex-col items-start gap-5">
         <div>
           <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
             Signature Voyages ✦
@@ -521,9 +521,17 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
             Rute Pilihan Nusantara
           </h2>
         </div>
-        <p className="max-w-md rounded-l-xl border-r-2 border-[#DFC793]/80 bg-[#070E1A]/45 px-4 py-3 text-sm leading-relaxed text-slate-100 backdrop-blur-sm md:text-right">
-          Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk menjangkau perairan paling jernih jauh dari keramaian.
-        </p>
+
+        <div className="relative max-w-lg pl-5">
+          {/* Garis emas vertikal dengan titik di tengah */}
+          <span className="pointer-events-none absolute bottom-0 left-0 top-0 w-[1.5px] bg-[#DFC793]/75">
+            <span className="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#DFC793]" />
+          </span>
+
+          <p className="text-sm leading-relaxed text-slate-200/95">
+            Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk menjangkau perairan paling jernih jauh dari keramaian.
+          </p>
+        </div>
       </div>
 
         <div className="grid gap-6 md:grid-cols-3">
