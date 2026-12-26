@@ -505,11 +505,13 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
 
       {/* VOYAGES SECTION */}
       <div className="bg-continuous-journey min-h-screen">
-      <section
+            <section
         id="voyages"
-        className="relative w-full px-4 py-24 md:px-8"
+        className="relative w-full overflow-hidden bg-[#070E1A] bg-cover bg-center bg-no-repeat px-4 py-24 md:px-8"
+        style={{ backgroundImage: "url('/bg-voyages.jpeg')" }}
       >
-        <div className="mx-auto max-w-6xl">
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#070E1A]/90 via-transparent to-[#070E1A]/95" />
+        <div className="relative z-10 mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
             <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
