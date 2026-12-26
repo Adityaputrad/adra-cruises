@@ -29,11 +29,11 @@ h1, h2, h3, h4, .font-serif {
       180deg,
       rgba(5, 11, 20, 0.35) 0%,
       rgba(6, 13, 24, 0.25) 35%,
-      rgba(6, 13, 24, 0.45) 75%,
+      rgba(6, 13, 24, 0.50) 75%,
       #050b14 100%
     ),
-    url("/bg-continuous-journey.jpeg");
-  background-size: 100% auto;
-  background-position: top center;
+    url("/bg-continuous-journey.jpg");
+  background-size: cover;
+  background-position: center 22%;
   background-repeat: no-repeat;
 }
