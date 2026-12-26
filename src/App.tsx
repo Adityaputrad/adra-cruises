@@ -512,20 +512,19 @@ className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-slate
       >
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#070E1A]/90 via-transparent to-[#070E1A]/95" />
         <div className="relative z-10 mx-auto max-w-6xl">
-        <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-          <div>
-            <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
-              Signature Voyages ✦
-            </span>
-            <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
-              Rute Pilihan Nusantara
-            </h2>
-          </div>
-          <p className="max-w-md text-sm leading-relaxed text-slate-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">
-            Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk
-            menjangkau perairan paling jernih jauh dari keramaian.
-          </p>
+              <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span className="text-xs uppercase tracking-[0.25em] text-[#DFC793]">
+            Signature Voyages ✦
+          </span>
+          <h2 className="mt-2 text-3xl font-light text-white md:text-4xl">
+            Rute Pilihan Nusantara
+          </h2>
         </div>
+        <p className="max-w-md rounded-l-xl border-r-2 border-[#DFC793]/80 bg-[#070E1A]/45 px-4 py-3 text-sm leading-relaxed text-slate-100 backdrop-blur-sm md:text-right">
+          Setiap pelayaran dikurasi bersama nahkoda dan pemandu lokal untuk menjangkau perairan paling jernih jauh dari keramaian.
+        </p>
+      </div>
 
         <div className="grid gap-6 md:grid-cols-3">
           {VOYAGES.map((voyage) => (
